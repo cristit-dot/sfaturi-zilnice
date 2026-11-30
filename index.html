@@ -1,0 +1,19 @@
+---
+layout: default
+title: Acasă
+---
+<section class="hero">
+  <h1>Sfaturi practice, în fiecare zi</h1>
+  <p>{{ site.description }}</p>
+  <ul class="cats">{% for c in site.categories_list %}<li>{{ c }}</li>{% endfor %}</ul>
+</section>
+{% include ad.html slot=site.adsense_slot_sidebar %}
+<ul class="post-list">
+{% for post in site.posts %}
+  <li>
+    <p class="meta">{{ post.date | date: "%d.%m.%Y" }} · {{ post.categories | join: ", " }}</p>
+    <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+    <p>{{ post.description | default: post.excerpt | strip_html | truncate: 160 }}</p>
+  </li>
+{% endfor %}
+</ul>

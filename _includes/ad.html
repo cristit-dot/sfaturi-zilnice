@@ -1,0 +1,6 @@
+{% if site.adsense_client != "" %}
+<div class="ad-slot">
+  <span class="ad-label">Publicitate</span>
+  <ins class="adsbygoogle" style="display:block" data-ad-client="{{ site.adsense_client }}" data-ad-slot="{{ include.slot }}" data-ad-format="auto" data-full-width-responsive="true"></ins>
+</div>
+{% endif %}

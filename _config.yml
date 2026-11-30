@@ -1,0 +1,18 @@
+title: Sfaturi Zilnice
+description: Ghiduri practice pentru viața de zi cu zi — rețete simple, economii, tehnologie, sănătate și casă.
+lang: ro
+url: "" # ex. https://sfaturizilnice.ro (completat la publicare)
+baseurl: ""
+timezone: Europe/Bucharest
+permalink: /:year/:month/:title/
+contact_email: contact@exemplu.ro # de înlocuit cu adresa reală
+# Completează după aprobarea AdSense (ex. ca-pub-1234567890123456). Cât timp e gol, reclamele nu se afișează.
+adsense_client: ""
+adsense_slot_article: ""
+adsense_slot_sidebar: ""
+categories_list: [Rețete, Bani, Tehnologie, Sănătate, Casă]
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+exclude: [README.md, Gemfile, Gemfile.lock, scripts, vendor]

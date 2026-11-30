@@ -1,0 +1,16 @@
+---
+layout: default
+---
+<article class="post">
+  <p class="meta">{{ page.date | date: "%d.%m.%Y" }}{% if page.categories.size > 0 %} · {{ page.categories | join: ", " }}{% endif %}</p>
+  <h1>{{ page.title }}</h1>
+  {% include ad.html slot=site.adsense_slot_article %}
+  <div class="content">{{ content }}</div>
+  {% include ad.html slot=site.adsense_slot_article %}
+</article>
+<aside class="related">
+  <h2>Citește și</h2>
+  <ul>
+  {% for p in site.posts limit:4 %}{% if p.url != page.url %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>{% endif %}{% endfor %}
+  </ul>
+</aside>
