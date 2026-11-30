@@ -1,8 +1,8 @@
 title: Sfaturi Zilnice
 description: Ghiduri practice pentru viața de zi cu zi — rețete simple, economii, tehnologie, sănătate și casă.
 lang: ro
-url: "" # ex. https://sfaturizilnice.ro (completat la publicare)
-baseurl: ""
+url: "https://cristit-dot.github.io" # se schimbă când ai domeniu propriu
+baseurl: "/sfaturi-zilnice" # se golește când ai domeniu propriu
 timezone: Europe/Bucharest
 permalink: /:year/:month/:title/
 contact_email: contact@exemplu.ro # de înlocuit cu adresa reală
